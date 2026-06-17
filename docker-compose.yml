@@ -1,0 +1,15 @@
+services:
+  postgres_db:
+    image: postgres:15-alpine
+    container_name: mcp_postgres_container
+    environment:
+      POSTGRES_USER: my_mcp_user
+      POSTGRES_PASSWORD: Atifkhan@1
+      POSTGRES_DB: expense_db
+    ports:
+      - "5432:5432" # Yeh line container ke port ko aapke laptop se connect karti hai
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

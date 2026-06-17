@@ -1,0 +1,9 @@
+mcp
+langchain
+langgraph
+python-dotenv
+langchain_mcp_adapters
+langchain-groq
+langchain-google-genai
+fastmcp
+psycopg2-binary
